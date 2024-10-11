@@ -1,4 +1,4 @@
-# OpenJBOD RP2040
+# Introduction
 
 The OpenJBOD RP2040 is a mini-ITX-compatible board, the main features of which include:
 
